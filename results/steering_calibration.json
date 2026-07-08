@@ -1,0 +1,98 @@
+{
+  "2": {
+    "1": {
+      "behavioral_drop_mean": 0.0038089103775285848,
+      "behavioral_drop_std": 0.0048121123585146445,
+      "n_samples": 12
+    },
+    "5": {
+      "behavioral_drop_mean": 0.022080516741245403,
+      "behavioral_drop_std": 0.024406652101226767,
+      "n_samples": 12
+    },
+    "10": {
+      "behavioral_drop_mean": 0.05628318866663956,
+      "behavioral_drop_std": 0.0674344631883604,
+      "n_samples": 12
+    },
+    "50": {
+      "behavioral_drop_mean": 0.9155381474956906,
+      "behavioral_drop_std": 0.09395279003240324,
+      "n_samples": 12
+    },
+    "100": {
+      "behavioral_drop_mean": 0.9998931656946595,
+      "behavioral_drop_std": 0.00017771644621805528,
+      "n_samples": 12
+    },
+    "200": {
+      "behavioral_drop_mean": 0.9998050267602568,
+      "behavioral_drop_std": 0.0004055739829962412,
+      "n_samples": 12
+    }
+  },
+  "6": {
+    "1": {
+      "behavioral_drop_mean": 0.0001370293181365383,
+      "behavioral_drop_std": 0.00028706105046594996,
+      "n_samples": 12
+    },
+    "5": {
+      "behavioral_drop_mean": 0.0023399770041770806,
+      "behavioral_drop_std": 0.004349549813176308,
+      "n_samples": 12
+    },
+    "10": {
+      "behavioral_drop_mean": 0.010645582298329709,
+      "behavioral_drop_std": 0.024357478573272334,
+      "n_samples": 12
+    },
+    "50": {
+      "behavioral_drop_mean": 0.523800770720422,
+      "behavioral_drop_std": 0.2842033154600434,
+      "n_samples": 12
+    },
+    "100": {
+      "behavioral_drop_mean": 0.9007189608751099,
+      "behavioral_drop_std": 0.1016766649332642,
+      "n_samples": 12
+    },
+    "200": {
+      "behavioral_drop_mean": 0.9999484618250496,
+      "behavioral_drop_std": 6.628908459584746e-05,
+      "n_samples": 12
+    }
+  },
+  "10": {
+    "1": {
+      "behavioral_drop_mean": 0.015363017004988875,
+      "behavioral_drop_std": 0.008893630618198872,
+      "n_samples": 12
+    },
+    "5": {
+      "behavioral_drop_mean": 0.07768713614303606,
+      "behavioral_drop_std": 0.04332774033535545,
+      "n_samples": 12
+    },
+    "10": {
+      "behavioral_drop_mean": 0.15768697932547,
+      "behavioral_drop_std": 0.08388766152304238,
+      "n_samples": 12
+    },
+    "50": {
+      "behavioral_drop_mean": 0.7702469343463173,
+      "behavioral_drop_std": 0.15831651220750115,
+      "n_samples": 12
+    },
+    "100": {
+      "behavioral_drop_mean": 0.9617311300047219,
+      "behavioral_drop_std": 0.05965850500383692,
+      "n_samples": 12
+    },
+    "200": {
+      "behavioral_drop_mean": 0.9963438971021022,
+      "behavioral_drop_std": 0.006433062670825995,
+      "n_samples": 12
+    }
+  }
+}
